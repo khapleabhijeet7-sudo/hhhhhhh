@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Creator Shop — digital services and products at affordable prices.">
+  <title>Creator Shop | Digital Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">C</span><span>CREATOR<small>SHOP & DIGITAL SERVICES</small></span></a>
+    <nav><a href="#products">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <button class="outline-btn" id="changeNameBtn" type="button">Sign in</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO CREATOR SHOP</p>
+        <h1>Smart solutions.<br><span>Better value.</span></h1>
+        <p>Explore useful digital services and shop offers made for you.</p>
+        <a class="primary-btn" href="#products">Explore products <span>→</span></a>
+        <div class="trust-line">✓ Clear prices &nbsp; ✓ Friendly support &nbsp; ✓ WhatsApp ordering</div>
+      </div>
+      <div class="hero-art" aria-label="Digital shopping illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glass-card"><span class="spark">✦</span><div class="mini-icon">C</div><h3>Your next idea<br>starts here.</h3><p>Digital • Creative • Simple</p><div class="mini-bars"><i></i><i></i><i></i></div></div>
+        <div class="float-tag tag-top">✦ Special offer</div><div class="float-tag tag-bottom">10% OFF*</div>
+      </div>
+    </section>
+
+    <section class="welcome-strip" id="welcomeStrip">
+      <div><strong id="welcomeText">Welcome! Sign in with your name to see your offer.</strong><span>Quick ordering, with support through WhatsApp.</span></div>
+      <button class="outline-btn" id="stripSignIn" type="button">Enter your name</button>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">THE CREATOR COLLECTION</p><h2>Shop our services</h2></div><p>Choose a service to see details and order.</p></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="disclaimer">*The 10% offer is a promotional discount shown on this demo website. Confirm the final price and discount eligibility with Creator before payment.</p>
+    </section>
+
+    <section class="about" id="about"><div class="about-symbol">✦</div><div><p class="eyebrow">WHY CREATOR?</p><h2>Digital help, made simple.</h2><p>We help customers with digital business support, document preparation, resumes, presentations and other creative services. We confirm the scope and final price before starting.</p></div></section>
+    <section class="contact-section" id="contact"><div><p class="eyebrow">NEED HELP?</p><h2>Let's talk about what you need.</h2><p>Contact Creator on WhatsApp to ask a question or place an order.</p></div><a class="primary-btn" href="https://wa.me/919529053873?text=Hello%20Creator%2C%20I%20need%20help." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Creator Shop</span><span>Affordable services. Digital growth.</span></footer>
+
+  <div class="modal-backdrop" id="nameModal" role="dialog" aria-modal="true" aria-labelledby="nameTitle">
+    <div class="modal">
+      <button class="modal-close" id="closeNameModal" aria-label="Close" type="button">×</button>
+      <div class="modal-icon">C</div><p class="eyebrow">WELCOME TO CREATOR</p><h2 id="nameTitle">What should we call you?</h2>
+      <p>Enter your name to personalize your shopping experience.</p>
+      <form id="nameForm"><label for="customerName">Your name</label><input id="customerName" name="customerName" maxlength="40" placeholder="Enter your name" autocomplete="given-name" required><button class="primary-btn full-btn" type="submit">Continue →</button></form>
+      <small>This demo remembers your name only in this browser. It is not a secure account login.</small>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerTitle">
+    <div class="modal offer-modal">
+      <button class="modal-close" id="closeOfferModal" aria-label="Close offer" type="button">×</button>
+      <div class="offer-burst">10%<small>OFF</small></div><p class="eyebrow">A LITTLE THANK-YOU</p><h2 id="offerTitle">Your special offer is here!</h2>
+      <p id="offerGreeting">Enjoy 10% off eligible services.</p>
+      <p class="offer-note">Ask us to confirm your discounted total before placing an order.</p>
+      <button class="primary-btn full-btn" id="browseOffer" type="button">Explore the shop →</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
