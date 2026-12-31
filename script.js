@@ -4,7 +4,7 @@ const DISCOUNT = 10;
 // Edit these sample services and prices to match your real shop.
 const products = [
   {name:"Google Business Profile Help", icon:"📍", price:99, description:"Help with business details, profile setup guidance and updates."},
-  {name:"Resume / CV Creation", icon:"📄", price:49, description:"A neat, professional resume for study or job applications."},
+  {name:"WEB Site on google ", icon:"📄", price:110, description:"A neat, professional resume for study or job applications."},
   {name:"Document Typing & Formatting", icon:"✍️", price:49, description:"Typed and neatly formatted letters, applications and documents."},
   {name:"PowerPoint Presentation", icon:"📊", price:99, description:"A clear presentation for a project, seminar or small business."},
   {name:"Excel Sheet Setup", icon:"📈", price:79, description:"Simple records, totals, attendance, marksheets or expense sheets."},
